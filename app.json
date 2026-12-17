@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "FridgeChef",
+    "slug": "fridgechef",
+    "scheme": "fridgechef",
+    "version": "3.5.10",
+    "orientation": "default",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow FridgeChef to scan food barcodes."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#286b52"
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dhanishgopi.fridgechef"
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "POST_NOTIFICATIONS"
+      ],
+      "package": "com.dhanishgopi.fridgechef",
+      "usesCleartextTraffic": false,
+      "versionCode": 37
+    }
+  }
+}
